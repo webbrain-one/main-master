@@ -1,3 +1,5 @@
+
+
 <p style="text-align: center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p style="text-align: center">
@@ -50,7 +52,7 @@ $ composer create-project arwp/main-master {nama-proyek-anda}
 # ---- ATAU -----
 # Clone repositori
 $ git clone https://github.com/arwahyu01/main-master.git {nama-proyek-anda}
-$ cd main-master
+$ cd {nama-proyek-anda}
 $ composer install
 $ cp .env.example .env
 $ php artisan key:generate
